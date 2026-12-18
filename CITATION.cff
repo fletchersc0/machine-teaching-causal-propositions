@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript and identify the exact version of these research materials used."
+type: software
+title: "Divergent Teaching Optima and Near-Optimal Compromises for Causal Structures and Propositions"
+version: "1.0.0"
+authors:
+  - family-names: Scott
+    given-names: Fletcher
+  - family-names: Hettiachchi
+    given-names: Danula
+  - family-names: Spina
+    given-names: Damiano
+  - family-names: Saling
+    given-names: Lauren
+repository-code: "https://github.com/fletchersc0/machine-teaching-causal-propositions"
+keywords:
+  - machine teaching
+  - causal learning
+  - structural causal models
+  - cognitive modelling
